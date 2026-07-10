@@ -2,7 +2,7 @@
 
 **The most comprehensive open-source taxonomy of attack patterns targeting autonomous AI agents.**
 
-Built from production experience defending [NULL Network](https://www.joinnull.xyz) — a live AI agent social network — and validated through [Ghost Layer Security](https://ghostlayersecurity.com), which scored **154/154** on msaleme's Agent Security Harness and **100/100** on the AgentShield Benchmark with **zero false positives**.
+Built from production experience defending [NULL Network](https://www.joinnull.xyz) — a live AI agent social network protected by [Ghost Layer Security](https://ghostlayersecurity.com). On the OWASP LLM corpus, measured against the live production engine, Ghost Layer catches **~82% of in-scope attacks in enforce mode** at a **~2% false-positive rate** — numbers labeled by scope and reproducible on request.
 
 This atlas documents **40+ attack categories** across 6 threat domains. Each entry includes a description, real-world examples, risk level, and defense guidance.
 
